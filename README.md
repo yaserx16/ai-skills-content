@@ -1,6 +1,6 @@
-# MO3ALIMI content
+# AI Skills content
 
-Skills and agents published on MO3ALIMI. This repository is the source of truth for the files; the website only stores metadata and explanations.
+Skills and agents published on AI Skills. This repository is the source of truth for the files; the website only stores metadata and explanations.
 
 ## Structure
 
